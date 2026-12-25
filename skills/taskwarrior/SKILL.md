@@ -1,21 +1,20 @@
 ---
 name: taskwarrior
 description: >-
-  Use whenever the user wants to interact with their Taskwarrior task list via
-  the `task` CLI — reading, querying, summarizing, adding, modifying, completing,
-  starting/stopping, or annotating tasks, building filter expressions, working
-  with projects/tags/priorities/due dates, or configuring contexts, recurrence,
-  reports, and UDAs. Trigger on phrases like "what's on my task list", "add a
-  task", "mark X done", "what's overdue", "show my work tasks", "tasks due this
-  week", "annotate", "taskwarrior", "task warrior", or any mention of `task add`
-  / `task modify` / TaskChampion. Prefer this skill over raw `task` commands,
-  because Taskwarrior has sharp edges (active contexts silently filter results,
-  interactive prompts block automation, short ids renumber, and export can emit
-  invalid JSON) that this skill handles correctly. Also use this skill when the
-  agent keeps the plan for its own multi-step work in Taskwarrior instead of an
-  ephemeral todo list, a markdown checklist or an issue tracker: writing the
-  steps as tasks, recording context in annotations, and resuming a plan that a
-  long or dropped session left behind — see the "Self-tracking" section.
+  Use whenever the user wants to work with their Taskwarrior task list via the
+  `task` CLI: reading, querying, summarizing, adding, modifying, completing,
+  starting/stopping or annotating tasks, building filters, working with
+  projects/tags/priorities/due dates, or configuring contexts, recurrence,
+  reports and UDAs. Trigger on phrases like "what's on my task list", "add a
+  task", "mark X done", "what's overdue", "tasks due this week",
+  "taskwarrior", or any mention of `task add` / `task modify` / TaskChampion.
+  Prefer this skill over raw `task` commands: Taskwarrior has sharp edges
+  (active contexts silently filter results, interactive prompts block
+  automation, short ids renumber, export can emit invalid JSON) that it
+  handles. Also use it when the agent keeps the plan for its own multi-step
+  work in Taskwarrior instead of an ephemeral todo list or markdown checklist:
+  writing steps as tasks, recording context in annotations, and resuming a
+  plan a dropped session left behind (see "Self-tracking").
 ---
 
 # Taskwarrior
